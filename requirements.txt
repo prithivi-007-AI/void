@@ -1,0 +1,31 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+sqlalchemy
+
+# Multi-Agent & LLM
+langgraph
+crewai
+langchain
+langchain-openai
+
+# Computer Vision & OCR
+opencv-python
+ultralytics
+Pillow
+numpy
+scikit-image
+
+# Transformers
+requests
+transformers
+torch
+torchvision
+easyocr
+pytesseract
+
+# Google Generative AI
+google-generativeai
+requests
